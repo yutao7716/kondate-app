@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 0;
+  font-family: 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #FFFDF7;
+}
+button { font-family: inherit; }
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #E5E0D5; border-radius: 99px; }
